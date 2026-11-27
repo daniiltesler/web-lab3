@@ -1,0 +1,176 @@
+@charset "utf-8";
+
+/* Базові налаштування сторінки */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Шапка сторінки */
+.page-header {
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+
+/* Основна секція */
+.calc-section {
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.calc-section h2 {
+    color: #34495e;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Корпус калькулятора у стилі iOS */
+.calculator {
+    background-color: #000000;
+    width: 340px;
+    margin: 0 auto;
+    padding: 24px 20px 22px;
+    border-radius: 36px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+/* Дисплей із двома полями */
+.display {
+    padding: 8px 6px 16px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #1c1c1e;
+}
+
+.field-group {
+    text-align: right;
+}
+
+.field-group label {
+    display: block;
+    font-size: 11px;
+    color: #6e6e73;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.field-group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    text-align: right;
+    font-family: inherit;
+}
+
+/* Верхнє поле виразу */
+#expression {
+    font-size: 22px;
+    color: #a5a5a5;
+    margin-bottom: 10px;
+}
+
+#expression::placeholder {
+    color: #555558;
+}
+
+/* Нижнє поле результату */
+#result {
+    font-size: 44px;
+    font-weight: 300;
+    color: #ffffff;
+}
+
+#result::placeholder {
+    color: #ffffff;
+}
+
+/* Сітка кнопок 4 колонки */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Загальний стиль круглих кнопок */
+.btn {
+    height: 66px;
+    border: none;
+    border-radius: 33px;
+    font-size: 26px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:active {
+    transform: scale(0.94);
+}
+
+/* Кнопки цифр і крапки (темно-сірі) */
+.btn-num {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.btn-num:hover {
+    background-color: #4d4d4d;
+}
+
+/* Кнопки операцій та дорівнює (помаранчеві) */
+.btn-op,
+.btn-equals {
+    background-color: #ff9f0a;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.btn-op:hover,
+.btn-equals:hover {
+    background-color: #ffb340;
+}
+
+/* Верхні службові кнопки AC та стирання (світло-сірі) */
+.btn-func {
+    background-color: #a5a5a5;
+    color: #000000;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.btn-func:hover {
+    background-color: #c7c7c7;
+}
+
+/* Широкі кнопки на 2 колонки */
+.btn-wide {
+    grid-column: span 2;
+}
+
+/* Кнопка нуля з вирівнюванням зліва, як в iOS */
+.btn-zero {
+    grid-column: span 2;
+    text-align: left;
+    padding-left: 26px;
+}

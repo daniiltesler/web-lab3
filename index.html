@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 Варіант 7</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Підключення скрипту з атрибутом defer -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Шапка сторінки -->
+    <header class="page-header">
+        <h1>Лабораторна робота №3: Використання DOM засобами мови JavaScript</h1>
+        <p>Виконав: студент групи КІУКІу-25-1, варіант 7</p>
+    </header>
+
+    <!-- Основний блок із калькулятором -->
+    <main>
+        <section class="calc-section">
+            <h2>Індивідуальне завдання: Калькулятор</h2>
+
+            <div class="calculator">
+                <!-- Дисплей калькулятора з двома полями -->
+                <div class="display">
+                    <div class="field-group">
+                        <label for="expression">Вираз</label>
+                        <input type="text" id="expression" readonly placeholder="0">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="result">Результат</label>
+                        <input type="text" id="result" readonly placeholder="0">
+                    </div>
+                </div>
+
+                <!-- Сітка кнопок у стилі iOS -->
+                <div class="buttons">
+                    <button type="button" id="clear-btn" class="btn btn-func btn-wide">AC</button>
+                    <button type="button" id="back-btn" class="btn btn-func">⌫</button>
+                    <button type="button" class="btn btn-op" value="/">÷</button>
+
+                    <button type="button" class="btn btn-num" value="7">7</button>
+                    <button type="button" class="btn btn-num" value="8">8</button>
+                    <button type="button" class="btn btn-num" value="9">9</button>
+                    <button type="button" class="btn btn-op" value="*">×</button>
+
+                    <button type="button" class="btn btn-num" value="4">4</button>
+                    <button type="button" class="btn btn-num" value="5">5</button>
+                    <button type="button" class="btn btn-num" value="6">6</button>
+                    <button type="button" class="btn btn-op" value="-">−</button>
+
+                    <button type="button" class="btn btn-num" value="1">1</button>
+                    <button type="button" class="btn btn-num" value="2">2</button>
+                    <button type="button" class="btn btn-num" value="3">3</button>
+                    <button type="button" class="btn btn-op" value="+">+</button>
+
+                    <button type="button" class="btn btn-num btn-zero" value="0">0</button>
+                    <button type="button" class="btn btn-num" value=".">.</button>
+                    <button type="button" id="equals-btn" class="btn btn-equals">=</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
